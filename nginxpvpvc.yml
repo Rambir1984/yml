@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-pod
+  labels:
+    app: nginx-pod
+
+spec:
+  containers:
+  - name: nginx-container
+    image: nginx
+
+    ports:
+      - containerPort: 80
+
+    volumeMounts:
+    - name: ram-disk
+      mountPath: /usr/share/nginx/html
+
+    - name: sun-disk
+      mountPath: /home/
+
+  volumes:
+  - name: ram-disk
+    emptyDir:
+      sizeLimit: 500Mi
+
+  - name: sun-disk
+    emptyDir:
+      sizeLimit: 500Mi
+
+  
+
