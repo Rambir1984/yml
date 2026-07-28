@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mypvc
+spec:
+  volumeName: vatspv.pv
+  
+
+  accessModes:
+    - ReadWriteMany
+
+  storageClassName: ""
+
+  resources:
+    requests:
+      storage: 10Gi
