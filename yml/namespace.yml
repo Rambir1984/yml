@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ram-ns
+  labels:
+    created: "ram"
+    detail: "vats"

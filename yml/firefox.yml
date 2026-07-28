@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: firefox-pod
+  labels:
+    app: firefox-pod
+  namespace: ram-ns
+
+spec:
+  containers:
+  - name: firefox-container
+    image: jlesage/firefox
+    ports: 
+    - containerPort: 5800
